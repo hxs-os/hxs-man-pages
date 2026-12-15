@@ -1,0 +1,51 @@
+.Dd December 15, 2026
+.Dt HXS-INTRO 0
+.Os HxS
+.Sh NAME
+.Nm hxs-intro
+.Nd introduction to the HxS system
+.Sh DESCRIPTION
+HxS is a Linux-based operating system
+.Pq commonly known as a Linux distribution
+built around correctness and simplicity.
+.Pp
+Similarly to various Linux distributions, HxS is composed of a set of
+packages that compose a complete operating system.
+.Pp
+The
+.Xr intro 0
+manual page describes the broader GNU/Linux system.
+.Ss Package-Management
+HxS uses the
+.Xr xpt 8
+package-management utility.
+.Pp
+.Xr xpt 8
+is used to install, manage, and track software
+.Pq packages
+in an HxS system.
+.Ss Sets
+In HxS, a set is a collection of packages that compose a base system.
+.Pp
+The official sets are:
+.Bl -tag -width Ds
+.It Ar standard
+The flagship set, composed of first-class HxS software. It is experimental and prone to breaking.
+.It Ar gnu
+A set composed of GNU software, preferred for compatibility and reliability. This set provides a larger collection of packages at the cost of size.
+.It Ar minimal
+A set composed of statically-linked versions of
+.Ar standard
+packages.
+.El
+.Ss PackageTracker
+The HxS PackageTracker, inspired by the
+.Fx
+ports collection, provides a way for users to build software
+from source using
+.Xr ebs 5
+formulae.
+.Sh SEE ALSO
+.Xr intro 0 ,
+.Xr ebs 5 ,
+.Xr xpt 8
