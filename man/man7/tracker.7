@@ -1,0 +1,41 @@
+.Dd December 15, 2026
+.Dt TRACKER 7
+.Os HxS
+.Sh NAME
+.Nm tracker
+.Nd introduction to PackageTracker
+.Sh DESCRIPTION
+The HxS PackageTracker tree provides a collection
+of
+.Xr ebs 5
+formulae used to build software from source to use within an
+HxS system.
+.Ss Obtaining PackageTracker
+The HxS PackageTracker is available through a
+.Xr git 1
+repository at:
+.D1 Lk https://github.com/hxs-os/hxs-packagetracker .
+Users are recommended to maintain a copy of the PackageTracker tree in
+.Pa /usr/tracker .
+.Pp
+e.g. To clone into
+.Pa /usr/tracker :
+.D1 Ic git clone https://github.com/hxs-os/hxs-packagetracker /usr/tracker
+.Ss Building Packages
+The
+.Xr ebs 1
+utility provides a build system used to compile and package formulae.
+.D1 Ic ebs build /usr/tracker/dash/dash-0.5.13.5.ebs
+Use
+.Xr xpt 8
+to install the built package:
+.D1 Ic xpt -if dash-0.5.13.5.xpt
+.Pp
+The host system should provide all the build and runtime dependencies the package requires.
+.Ic ebs deps
+lists the dependencies used by the formulae to build, test, and run the package.
+.Sh SEE ALSO
+.Xr ebs 1 ,
+.Xr git 1 ,
+.Xr ebs 5 ,
+.Xr xpt 8
