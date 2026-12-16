@@ -30,9 +30,11 @@ In HxS, a set is a collection of packages that compose a base system.
 The official sets are:
 .Bl -tag -width Ds
 .It Ar standard
-The flagship set, composed of first-class HxS software. It is experimental and prone to breaking.
+The flagship set, composed of first-class HxS software.
+It is experimental and prone to breaking.
 .It Ar gnu
-A set composed of GNU software, preferred for compatibility and reliability. This set provides a larger collection of packages at the cost of size.
+A set composed of GNU software, preferred for compatibility and reliability.
+This set provides a larger collection of packages at the cost of size.
 .It Ar minimal
 A set composed of statically-linked versions of
 .Ar standard
@@ -48,4 +50,6 @@ formulae.
 .Sh SEE ALSO
 .Xr intro 0 ,
 .Xr ebs 5 ,
-.Xr xpt 8
+.Xr xpt 8 ,
+.Xr xpt-buildpackage 8 ,
+.Xr xpt-mkchroot 8

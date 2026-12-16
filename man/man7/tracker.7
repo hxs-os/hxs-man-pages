@@ -31,9 +31,22 @@ Use
 to install the built package:
 .D1 Ic xpt -if dash-0.5.13.5.xpt
 .Pp
-The host system should provide all the build and runtime dependencies the package requires.
+The host system should provide all
+the build and runtime dependencies the package requires.
 .Ic ebs deps
 lists the dependencies used by the formulae to build, test, and run the package.
+.Pp
+The
+.Xr xpt-mkchroot 8
+and
+.Xr xpt-buildpackage 8
+utilities allow for isolated formula builds.
+.Pp
+These utilities are part of the
+.Dq hxs-xpt-scripts
+package, which can be installed with
+.Xr xpt 8
+.D1 Ic xpt -in hxs-xpt-scripts .
 .Sh SEE ALSO
 .Xr ebs 1 ,
 .Xr git 1 ,
