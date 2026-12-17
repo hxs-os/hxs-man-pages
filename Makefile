@@ -19,13 +19,13 @@ install:
 	$(INSTALL) -d "$(DESTDIR)$(man0dir)" "$(DESTDIR)$(man7dir)"
 
 	$(INSTALL) -m 644 "man/man0/hxs-intro.0" "$(DESTDIR)$(man0dir)/hxs-intro.0"
-	$(INSTALL) -m 644 "man/man7/tracker.7" "man/man7/hxs-hier.7" "$(DESTDIR)$(man7dir)/tracker.7"
+	$(INSTALL) -m 644 "man/man7/tracker.7" "man/man7/hxs-hier.7" "$(DESTDIR)$(man7dir)"
 
 
 dist:
 	mkdir "$(DISTDIR)"
 	cp -r man/ CHANGELOG.md CONTRIBUTING.md README.md VERSION Makefile LICENSE "$(DISTDIR)"
-	tar czf "$(DISTFILE)" "$(DISTDIR)"
+	tar cJf "$(DISTFILE)" "$(DISTDIR)"
 	$(RM) -r "$(DISTDIR)"
 
 .PHONY: all install dist
