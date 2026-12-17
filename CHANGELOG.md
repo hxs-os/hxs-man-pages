@@ -12,4 +12,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - add basic project structure
 - add a basic `hxs-intro.0`
 - add a basic `tracker.7`
+- add a basic `hxs-hier.7`
 - add a basic `Makefile`

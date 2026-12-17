@@ -1,0 +1,49 @@
+.Dd December 16, 2026
+.Dt HXS-HIER 7
+.Os HxS
+.Sh NAME
+.Nm hxs-hier
+.Nd HxS filesystem hierarchy
+.Sh DESCRIPTION
+The HxS system extends over the traditional Linux filesystem hierarchy
+.Pq Xr hier 7
+with
+distribution-specific directories.
+.Bl -tag -width Ds
+.It Pa /usr/tracker
+Contains a copy of PackageTracker as described in
+.Xr tracker 7 .
+.It Pa /usr/swap0
+If using file-based swap, it should be located here.
+.It Pa /usr/site
+Directory hierarchy, similar to
+.Pa /usr
+or
+.Pa /usr/local ,
+but used for self-contained programs.
+.Pp
+Unlike
+.Pa /opt ,
+.Pa /usr/site
+is designed as a separate, self-contained
+program hierarchy, whereas
+.Pa /opt
+is designed for add-on application packages.
+.Pp
+This directory is optional and only created when needed.
+.El
+.Sh STANDARDS
+HxS follows the Filesystem Hierarchy Standard (FHS) Version 3.0 closely.
+.Lk https://refspecs.linuxfoundation.org/FHS_3.0/fhs
+.Pp
+HxS also follows usr-merge, which symlinks the top-level
+.Pa /bin ,
+.Pa /sbin ,
+and
+.Pa /lib
+to their respective equivalents in
+.Pa /usr .
+.Lk https://wiki.debian.org/UsrMerge
+.Sh SEE ALSO
+.Xr hier 7 ,
+.Xr tracker 7
