@@ -24,22 +24,6 @@ package-management utility.
 is used to install, manage, and track software
 .Pq packages
 in an HxS system.
-.Ss Sets
-In HxS, a set is a collection of packages that compose a base system.
-.Pp
-The official sets are:
-.Bl -tag -width Ds
-.It Ar standard
-The flagship set, composed of first-class HxS software.
-It is experimental and prone to breaking.
-.It Ar gnu
-A set composed of GNU software, preferred for compatibility and reliability.
-This set provides a larger collection of packages at the cost of size.
-.It Ar minimal
-A set composed of statically-linked versions of
-.Ar standard
-packages.
-.El
 .Ss PackageTracker
 The HxS PackageTracker, inspired by the
 .Fx
